@@ -9,9 +9,9 @@ Run the script and follow the instruction:
     Program_QSPI.bat    # for windows users
     ./Program_QSPI.sh   # for linux users
 
-To flash the Balto demo, you have to run points 1, 2, 4, and 5.
+To flash the Balto XIP demo included in the scripts, you have to run points 1, 2, 4, and 5.
 
-Remenber that if you have a TFT LCD 800x480, at u-boot prompt you have to set
+Remember that if you have a TFT LCD 800x480, at u-boot prompt you have to set
 
     setenv panel 0
     saveenv
