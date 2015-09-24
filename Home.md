@@ -9,14 +9,6 @@ Run the script and follow the instruction:
     Program_QSPI.bat    # for windows users
     ./Program_QSPI.sh   # for linux users
 
-To flash the Balto XIP demo included in the scripts, you have to run points 1, 2, 4, and 5.
+To flash the dewfaul Balto XIP demo included in the scripts, you have to run points 1, 2, 5, and 6.
 
-Remember that if you have a TFT LCD 800x480, at u-boot prompt you have to set
-
-    setenv panel 0
-    saveenv
-
-while if you have a LVDS LCD 800x480, at u-boot prompt you have to set
-
-    setenv panel 1
-    saveenv
+Please refer to [U-Boot environment](https://github.com/baltoboard/u-boot-2015.01/wiki#u-boot-environment) for further customizations.
